@@ -9,11 +9,27 @@ OcéanView permet de :
 
 **Outils :** Python, Flask, MySQL, Leaflet et Plotly.
 
-## Aperçu du projet
+## Aperçus du projet
 
-![Carte des mesures historiques Copernicus dans la version universitaire d’OcéanView.](docs/presentation.gif)
+L’application utilise les mesures historiques [Copernicus Marine](https://marine.copernicus.eu/) de 2024-2025 du projet d’origine.
 
-L’application utilise les mesures historiques [Copernicus Marine](https://marine.copernicus.eu/) de 2024-2025 du projet d’origine, également visibles dans la vidéo.
+### Explorer les mesures sur une carte
+
+Choisir un indicateur, une zone et une période pour afficher les mesures. Ici, les couleurs représentent la température de surface de l’eau en Europe, du 26 octobre au 2 novembre 2025.
+
+![Carte de la température de surface de l’eau en Europe, avec sa légende en degrés Celsius.](docs/carte-temperature.jpg)
+
+### Suivre l’évolution d’un indicateur
+
+Afficher une courbe sur la période choisie. Cet exemple montre l’évolution de la température de surface entre décembre 2024 et novembre 2025. Les autres vues permettent de comparer deux indicateurs ou d’observer la répartition des mesures.
+
+![Courbe d’évolution de la température de surface, avec les commandes de choix de l’indicateur et de la période.](docs/graphique-evolution.jpg)
+
+### Retrouver une sélection en favoris
+
+Enregistrer une zone, un indicateur et une période dans son compte, puis cliquer sur **Voir sur la carte** pour retrouver cette sélection.
+
+![Favori enregistré pour la température de surface en Europe du 26 octobre au 2 novembre 2025.](docs/favoris-selection.jpg)
 
 ## Télécharger et lancer
 
