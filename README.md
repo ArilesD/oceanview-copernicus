@@ -9,6 +9,8 @@ OcéanView permet de :
 
 **Outils :** Python, Flask, MySQL, Leaflet et Plotly.
 
+[Présentation du projet dans mon portfolio](https://ariles.pages.dev/#fiche-oceanview)
+
 ## Aperçus du projet
 
 L’application utilise les mesures historiques [Copernicus Marine](https://marine.copernicus.eu/) de 2024-2025 du projet d’origine.
